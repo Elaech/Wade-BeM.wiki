@@ -1,4 +1,3 @@
-# Meeting on the project topic
 ## Decided on
 * the type of cloud service provider (Google Cloud)
 * the type of architecture (SOA)
