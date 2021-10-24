@@ -6,8 +6,8 @@
 
 # Created
 * First iteration of an architecture diagram
-* A simple Python Web App powered by Flask, to test Google Cloud
-* A simple Node.js App to test Google Cloud
+* A simple Python Web Microservice powered by Flask, to test Google Cloud
+* A simple Node.js Web Microservice to test Google Cloud
 
 # Researched
 * A SPARQL database in google cloud, that supports updates
