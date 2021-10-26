@@ -1,5 +1,5 @@
 # Decided on
-* More details regarding project architecture
+* More details regarding the project architecture
 
 # Created 
 * A general (service-oriented) architecture of the Web application 
