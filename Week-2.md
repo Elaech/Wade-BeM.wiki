@@ -9,6 +9,5 @@
 
 
 # Researched
-* Methods of having live data in Stardog database
 * Importing code from a private repo in Google Cloud
-* Semantic Web
+* Semantic Web (SPARQL, vocabularies)
