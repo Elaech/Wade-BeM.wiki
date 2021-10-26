@@ -10,4 +10,4 @@
 * A simple Node.js Web Microservice deployed to Google Cloud (using Container Registry and Cloud Run)
 
 # Researched
-* A SPARQL database in google cloud, that supports updates 
+* A SPARQL database in Google Cloud, that supports updates 
