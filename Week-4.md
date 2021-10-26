@@ -6,4 +6,4 @@
 * Use case diagrams corresponding to main functionalities (authentication, search, recommendations, etc.) - first iteration
 
 # Researched
-* Authentication and authorization methods and services for Node JS 
+* Authentication and authorization modules, middlewares and services for Node JS 
