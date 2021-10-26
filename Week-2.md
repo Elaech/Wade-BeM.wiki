@@ -1,6 +1,6 @@
 # Decided on
-* the ontology database provider (Stardog)
-* the project that the team will take: Beverage Manager (Bem)
+* the (knowledge graph) database provider (Stardog)
+* the project that the team will take: Beverage Manager (BeM)
 * the order of creating the microservices (ordered by importance)
 
 # Created
