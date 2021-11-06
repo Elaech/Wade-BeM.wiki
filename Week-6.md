@@ -5,3 +5,4 @@
 
 
 # Researched
+* Ontologies (clases, properties, characteristics, reasoning, best practices)
