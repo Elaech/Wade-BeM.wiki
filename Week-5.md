@@ -6,7 +6,7 @@
 
 
 # Researched
-* RDF, vocabularies
+* RDF, vocabularies, RDFS
 * Linked data principles
 * GraphQl vs REST in the context of our project
 
