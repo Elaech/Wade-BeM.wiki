@@ -4,7 +4,7 @@
 
 # Created
 * Front End of Beverage Manager using Next.js in combination with Apollo Client and Typescript
-* Front End user authentication on all pages
+* Front End user authentication on all pages with Firebase
 
 # Researched
 * Firebase auth
