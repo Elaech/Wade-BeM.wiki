@@ -7,3 +7,6 @@
   - Implemented (all 2) endpoints for recipes
 
 ## Work done week 2
+* Work on search and filter service:
+  - Implemented endpoint for users 
+  
