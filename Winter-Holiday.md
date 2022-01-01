@@ -9,4 +9,8 @@
 ## Work done week 2
 * Work on search and filter service:
   - Implemented endpoint for users 
+  - Implemented endpoint for reviews
+  - Implemented endpoint for offers
+* Testing and updates for search and filter service
+* Testing and updates for user profile service
   
